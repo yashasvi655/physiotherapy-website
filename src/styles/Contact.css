@@ -1,0 +1,258 @@
+
+/* CONTACT HERO */
+
+.contact-hero {
+  background: var(--background);
+  padding: 90px 0;
+  text-align: center;
+}
+
+.contact-hero h1 {
+  font-size: 48px;
+  margin: 15px 0;
+}
+
+.contact-hero p {
+  max-width: 600px;
+  margin: 0 auto;
+  color: #666;
+  line-height: 1.7;
+}
+
+
+/* CONTACT SECTION */
+
+.contact-container {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 70px;
+  align-items: start;
+}
+
+
+/* CONTACT INFORMATION */
+
+.contact-info h2,
+.contact-form-wrapper h2,
+.clinic-location h2 {
+  font-size: 30px;
+  margin: 12px 0;
+}
+
+.contact-info > p,
+.contact-form-wrapper > p,
+.clinic-location > .container > p {
+  color: #666;
+  line-height: 1.7;
+  margin-bottom: 30px;
+}
+
+.contact-detail {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.contact-icon {
+  width: 50px;
+  height: 50px;
+  background: var(--background);
+  color: var(--primary);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 23px;
+}
+
+.contact-detail h3 {
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+.contact-detail p {
+  color: #666;
+  font-size: 14px;
+}
+
+.contact-socials {
+  margin-top: 35px;
+}
+
+.contact-socials h3 {
+  margin-bottom: 12px;
+}
+
+.contact-socials a {
+  display: inline-block;
+  color: var(--primary);
+  margin-right: 20px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.contact-socials a:hover {
+  text-decoration: underline;
+}
+
+
+/* CONTACT FORM */
+
+.contact-form-wrapper {
+  background: var(--white);
+  padding: 35px;
+  border-radius: 16px;
+  box-shadow: 0 8px 35px rgba(0, 0, 0, 0.07);
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  font-weight: 600;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  font: inherit;
+  font-size: 14px;
+  transition: border-color 0.2s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: var(--primary);
+}
+
+.form-group textarea {
+  resize: vertical;
+}
+
+.error-message {
+  color: #d93025;
+  font-size: 13px;
+  margin-top: 6px;
+}
+
+.contact-submit {
+  border: none;
+  cursor: pointer;
+  width: 100%;
+  font: inherit;
+}
+
+.success-message {
+  color: #245642;
+  background: #e8f1ec;
+  padding: 14px;
+  border-radius: 8px;
+  margin-top: 18px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+
+/* CLINIC LOCATION */
+
+.clinic-location {
+  background: var(--secondary);
+  text-align: center;
+}
+
+.location-placeholder {
+  min-height: 280px;
+  background: #e5e9e5;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 30px;
+  color: #555;
+}
+
+.location-placeholder span {
+  font-size: 40px;
+  color: var(--primary);
+  margin-bottom: 10px;
+}
+
+.location-placeholder h3 {
+  margin-bottom: 8px;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 992px) {
+  .contact-container {
+    gap: 35px;
+  }
+}
+
+@media (max-width: 768px) {
+  .contact-hero {
+    padding: 65px 0;
+  }
+
+  .contact-hero h1 {
+    font-size: 36px;
+  }
+
+  .contact-container {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .contact-form-wrapper {
+    padding: 25px;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-hero h1 {
+    font-size: 30px;
+  }
+
+  .contact-info h2,
+  .contact-form-wrapper h2,
+  .clinic-location h2 {
+    font-size: 25px;
+  }
+
+  .contact-form-wrapper {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .contact-form-wrapper {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .form-group input,
+  .form-group textarea {
+    min-width: 0;
+  }
+
+  .contact-submit {
+    width: 100%;
+  }
+
+  .location-placeholder {
+    min-height: 220px;
+    padding: 20px;
+  }
+}

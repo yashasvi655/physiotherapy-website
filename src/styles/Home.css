@@ -1,0 +1,597 @@
+
+/* ==============================
+   HERO SECTION
+============================== */
+
+.hero {
+  background: var(--background);
+  padding: 65px 0;
+}
+
+.hero-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 50px;
+}
+
+.hero-label,
+.section-label {
+  display: inline-block;
+  color: var(--primary);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 18px;
+}
+
+.hero-content h1 {
+  font-size: clamp(38px, 5vw, 62px);
+  margin-bottom: 22px;
+}
+
+.hero-content h1 span {
+  display: block;
+  color: var(--primary);
+}
+
+.hero-content p {
+  color: var(--gray);
+  font-size: 17px;
+  max-width: 480px;
+  margin-bottom: 30px;
+}
+
+.hero-image img {
+  width: 100%;
+  height: 430px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* ==============================
+   ABOUT SECTION
+============================== */
+
+.about-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 65px;
+}
+
+.about-image img {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.about-content h2,
+.facilities-content h2 {
+  font-size: 36px;
+  margin-bottom: 22px;
+}
+
+.about-content p,
+.facilities-content p {
+  color: var(--gray);
+  margin-bottom: 18px;
+}
+
+.text-link {
+  display: inline-block;
+  color: var(--primary);
+  font-weight: 700;
+  margin-top: 12px;
+}
+
+/* ==============================
+   SECTION HEADINGS
+============================== */
+
+.section-heading {
+  text-align: center;
+  max-width: 650px;
+  margin: 0 auto 45px;
+}
+
+.section-heading h2 {
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.section-heading p {
+  color: var(--gray);
+}
+
+/* ==============================
+   SERVICES SECTION
+============================== */
+
+
+/* ==============================
+   SERVICES SECTION
+============================== */
+
+.services-section {
+  background: var(--secondary);
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.service-card {
+  background: var(--white);
+  padding: 28px 22px;
+  border-radius: 10px;
+  position: relative;
+  transition: 0.3s ease;
+  min-width: 0;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.service-icon {
+  width: 50px;
+  height: 50px;
+  background: var(--background);
+  color: var(--primary);
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  font-size: 24px;
+  margin-bottom: 18px;
+}
+
+.service-number {
+  color: var(--primary);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.service-card h3 {
+  font-size: 19px;
+  margin: 12px 0;
+  line-height: 1.3;
+}
+
+.service-card p {
+  color: var(--gray);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.service-arrow {
+  display: block;
+  text-align: right;
+  color: var(--primary);
+  font-size: 22px;
+  margin-top: 15px;
+}
+
+
+/* ==============================
+   TREATMENT APPROACH
+============================== */
+
+.approach-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.approach-card {
+  border-left: 3px solid var(--primary);
+  padding: 15px 20px;
+  background: var(--background);
+  border-radius: 0 8px 8px 0;
+}
+
+.approach-card span {
+  color: var(--primary);
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.approach-card h3 {
+  margin: 12px 0;
+  font-size: 21px;
+}
+
+.approach-card p {
+  color: var(--gray);
+  font-size: 14px;
+}
+
+/* ==============================
+   DOCTORS SECTION
+============================== */
+
+.doctors-section {
+  background: var(--secondary);
+}
+
+.doctors-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  max-width: 800px;
+  margin: auto;
+}
+
+.doctor-card {
+  background: var(--white);
+  border-radius: 12px;
+  overflow: hidden;
+  transition: 0.3s ease;
+}
+
+.doctor-card:hover {
+  transform: translateY(-5px);
+}
+
+.doctor-image img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.doctor-info {
+  padding: 22px;
+}
+
+.doctor-info h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.doctor-specialization {
+  color: var(--primary) !important;
+  font-weight: 600;
+}
+
+.doctor-info p {
+  color: var(--gray);
+  font-size: 14px;
+}
+
+/* ==============================
+   TESTIMONIAL SECTION
+============================== */
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.testimonial-card {
+  padding: 28px;
+  border: 1px solid #E5E5E5;
+  border-radius: 10px;
+  background: var(--white);
+}
+
+.testimonial-stars {
+  color: #D99B32;
+  letter-spacing: 3px;
+  margin-bottom: 18px;
+}
+
+.testimonial-review {
+  color: var(--gray);
+  font-size: 14px;
+  margin-bottom: 22px;
+}
+
+.testimonial-card h3 {
+  font-size: 17px;
+  margin-bottom: 5px;
+}
+
+.testimonial-card span {
+  color: var(--primary);
+  font-size: 13px;
+}
+
+/* ==============================
+   FACILITIES SECTION
+============================== */
+
+.facilities-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 55px;
+}
+
+.facilities-image img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* ==============================
+   APPOINTMENT CTA
+============================== */
+
+.appointment-cta {
+  background: var(--primary);
+  color: var(--white);
+  padding: 75px 0;
+  text-align: center;
+}
+
+.cta-content > span {
+  font-size: 13px;
+  letter-spacing: 2px;
+  font-weight: 600;
+}
+
+.cta-content h2 {
+  color: var(--white);
+  font-size: 38px;
+  margin: 18px 0;
+}
+
+.cta-content p {
+  color: #E8F1EC;
+  margin-bottom: 28px;
+}
+
+.cta-btn {
+  background: var(--white);
+  color: var(--primary);
+}
+
+.cta-btn:hover {
+  background: var(--secondary);
+  color: var(--primary);
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+============================== */
+
+@media (max-width: 992px) {
+  .services-grid,
+  .approach-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero-container {
+    gap: 30px;
+  }
+
+  .hero-image img {
+    height: 350px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-container,
+  .about-container,
+  .facilities-container {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding: 45px 0;
+  }
+
+  .hero-image {
+    order: -1;
+  }
+
+  .hero-image img {
+    height: 300px;
+  }
+
+  .about-container,
+  .facilities-container {
+    gap: 30px;
+  }
+
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section-heading h2,
+  .about-content h2,
+  .facilities-content h2 {
+    font-size: 29px;
+  }
+
+  .cta-content h2 {
+    font-size: 30px;
+  }
+}
+
+@media (max-width: 480px) {
+  .services-grid,
+  .approach-grid,
+  .doctors-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .doctor-image img {
+    height: 280px;
+  }
+
+  .hero-content h1 {
+    font-size: 38px;
+  }
+}
+
+/* HOMEPAGE RESPONSIVE DESIGN */
+
+@media (max-width: 1024px) {
+  .hero-container,
+  .about-container {
+    gap: 35px;
+  }
+
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .doctors-grid,
+  .testimonials-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .facilities-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-container,
+  .about-container {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-content {
+    text-align: center;
+  }
+
+  .hero-image {
+    width: 100%;
+  }
+
+  .hero-image img {
+    width: 100%;
+    max-height: 360px;
+    object-fit: cover;
+  }
+
+  .services-grid,
+  .approach-grid,
+  .doctors-grid,
+  .testimonials-grid,
+  .facilities-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-image img {
+    width: 100%;
+    max-height: 350px;
+    object-fit: cover;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-content h1 {
+    font-size: 34px;
+  }
+
+  .hero-content p {
+    font-size: 14px;
+  }
+
+  .service-card,
+  .doctor-card,
+  .testimonial-card {
+    width: 100%;
+  }
+}
+
+/* ==============================
+   SERVICES RESPONSIVENESS
+============================== */
+
+/* Tablets and smaller laptops */
+@media (max-width: 1024px) {
+  .services-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .service-card {
+    padding: 22px 18px;
+  }
+
+  .service-icon {
+    width: 44px;
+    height: 44px;
+    font-size: 21px;
+    margin-bottom: 14px;
+  }
+
+  .service-card h3 {
+    font-size: 17px;
+    margin: 9px 0;
+  }
+
+  .service-card p {
+    font-size: 13px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .services-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .service-card {
+    padding: 16px 13px;
+    border-radius: 8px;
+  }
+
+  .service-icon {
+    width: 36px;
+    height: 36px;
+    font-size: 18px;
+    margin-bottom: 12px;
+  }
+
+  .service-number {
+    font-size: 11px;
+  }
+
+  .service-card h3 {
+    font-size: 15px;
+    margin: 8px 0;
+  }
+
+  .service-card p {
+    font-size: 12px;
+    line-height: 1.5;
+  }
+
+  .service-arrow {
+    font-size: 18px;
+    margin-top: 10px;
+  }
+}
+
+/* Very small mobile screens */
+@media (max-width: 360px) {
+  .services-grid {
+    gap: 9px;
+  }
+
+  .service-card {
+    padding: 13px 10px;
+  }
+
+  .service-card h3 {
+    font-size: 14px;
+  }
+
+  .service-card p {
+    font-size: 11px;
+  }
+}
+
+

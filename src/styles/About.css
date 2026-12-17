@@ -1,0 +1,328 @@
+
+/* ABOUT PAGE HERO */
+.about-hero {
+  background: var(--background, #e8f1ec);
+  padding: 80px 0;
+}
+
+.about-hero-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 60px;
+}
+
+.about-hero-content h1 {
+  font-family: "Poppins", sans-serif;
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  line-height: 1.2;
+  margin: 18px 0;
+}
+
+.about-hero-content h1 span {
+  display: block;
+  color: var(--primary, #245642);
+}
+
+.about-hero-content p {
+  max-width: 520px;
+  line-height: 1.8;
+  margin-bottom: 28px;
+  color: #555;
+}
+
+.about-hero-image img {
+  width: 100%;
+  height: 430px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+/* SECTION HEADINGS */
+.about-page .section-heading {
+  max-width: 680px;
+  margin: 0 auto 45px;
+  text-align: center;
+}
+
+.about-page .section-heading h2,
+.why-content h2 {
+  font-family: "Poppins", sans-serif;
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  margin: 12px 0;
+}
+
+.about-page .section-heading p,
+.why-content > p {
+  color: #666;
+  line-height: 1.8;
+}
+
+/* MISSION AND VISION */
+.mission-section {
+  background: #fff;
+}
+
+.mission-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+.mission-card {
+  background: var(--secondary, #f5f1e9);
+  padding: 35px;
+  border-radius: 16px;
+  border-left: 4px solid var(--primary, #245642);
+}
+
+.mission-number {
+  color: var(--primary, #245642);
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.mission-card h3 {
+  font-family: "Poppins", sans-serif;
+  font-size: 1.4rem;
+  margin: 15px 0 10px;
+}
+
+.mission-card p {
+  color: #666;
+  line-height: 1.8;
+}
+
+/* EXPERTISE */
+.expertise-section {
+  background: #f8faf8;
+}
+
+.expertise-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.expertise-grid .service-card {
+  background: #fff;
+  padding: 28px 22px;
+  border-radius: 16px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease;
+}
+
+.expertise-grid .service-card:hover {
+  transform: translateY(-6px);
+}
+
+.expertise-grid .service-card h3 {
+  font-family: "Poppins", sans-serif;
+  margin: 14px 0 10px;
+}
+
+.expertise-grid .service-card p {
+  color: #666;
+  line-height: 1.7;
+  font-size: 14px;
+}
+
+/* TREATMENT METHODS */
+.treatment-section {
+  background: #fff;
+}
+
+.treatment-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.treatment-card {
+  padding: 25px;
+  border: 1px solid #e5ebe7;
+  border-radius: 14px;
+}
+
+.treatment-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: var(--background, #e8f1ec);
+  color: var(--primary, #245642);
+  font-weight: 700;
+}
+
+.treatment-card h3 {
+  font-family: "Poppins", sans-serif;
+  margin: 18px 0 10px;
+}
+
+.treatment-card p {
+  color: #666;
+  line-height: 1.7;
+  font-size: 14px;
+}
+
+/* WHY CHOOSE US */
+.why-section {
+  background: var(--secondary, #f5f1e9);
+}
+
+.why-container {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  align-items: center;
+  gap: 55px;
+}
+
+.why-image img {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  border-radius: 18px;
+}
+
+.why-content > p {
+  margin: 15px 0 25px;
+}
+
+.reasons-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.reason-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.reason-check {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  background: var(--primary, #245642);
+  color: #fff;
+  border-radius: 50%;
+  font-weight: 700;
+}
+
+.reason-item h3 {
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+.reason-item p {
+  color: #666;
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+/* FACILITIES */
+.facilities-section {
+  background: #fff;
+}
+
+.about-facilities-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.facility-item img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 14px;
+}
+
+.facility-item h3 {
+  font-family: "Poppins", sans-serif;
+  margin-top: 15px;
+  font-size: 17px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 992px) {
+  .about-hero-container,
+  .why-container {
+    gap: 35px;
+  }
+
+  .expertise-grid,
+  .treatment-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .about-hero {
+    padding: 55px 0;
+  }
+
+  .about-hero-container,
+  .why-container {
+    grid-template-columns: 1fr;
+  }
+
+  .about-hero-image img {
+    height: 330px;
+  }
+
+  .why-image img {
+    height: 350px;
+  }
+
+  .mission-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-facilities-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .facility-item img {
+    height: 280px;
+  }
+}
+
+@media (max-width: 480px) {
+  .expertise-grid,
+  .treatment-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-hero-content h1 {
+    font-size: 2.3rem;
+  }
+
+  .mission-card,
+  .treatment-card {
+    padding: 22px;
+  }
+}
+
+@media (max-width: 768px) {
+  .about-hero,
+  .mission-vision-container,
+  .expertise-grid,
+  .treatment-methods-grid,
+  .facilities-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-hero img,
+  .about-image img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+  }
+}
