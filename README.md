@@ -4,7 +4,7 @@ A modern, responsive physiotherapy website built using React and Vite. The websi
 
 ## Live Demo
 
-- **Website:** https://physiotherapy-website-physiocare-54ove9b7v.vercel.app
+- **Website:** https://physiotherapy-website-physiocare.vercel.app
 - **GitHub Repository:** https://github.com/yashasvi655/physiotherapy-website
 
 ## About the Project
